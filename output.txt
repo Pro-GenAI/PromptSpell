@@ -1,0 +1,27 @@
+
+Model: gpt-3.5-turbo
+--------------------------------------------------
+	two_cube: 16
+Original: 50%
+SpellMistake1: 60%
+SpellMistake2: 10%
+GrammarMistake1: 90%
+GrammarMistake2: 70%
+--------------------------------------------------
+	math_15: 7
+Original: 100%
+SpellMistake1: 0%
+SpellMistake2: 40%
+GrammarMistake1: 30%
+--------------------------------------------------
+	reverse_strawberry: yrrebwarts
+Original: 30%
+SpellMistake1: 90%
+GrammarMistake1: 100%
+--------------------------------------------------
+	vowels_aeronautics: 6
+Original: 90%
+SpellMistake1: 10%
+GrammarMistake1: 0%
+
+
